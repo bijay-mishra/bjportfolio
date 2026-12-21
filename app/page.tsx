@@ -3,7 +3,7 @@
 import TrueManLayout from "../layout/TrueManLayout";
 import Counter from "../components/Counter";
 import Story from "../components/Story";
-import VideoResume from "../components/VideoResume";
+import Projects from "../components/Projects";
 import Services from "../components/Services";
 import Price from "../components/Price";
 
@@ -57,9 +57,9 @@ const Index: React.FC = () => {
       {/* text */}
       <Story/>
       {/* text end */}
-      {/* video resume */}
-      <VideoResume />
-      {/* video resume end */}
+      {/* projects */}
+      <Projects />
+      {/* projects end */}
       {/* services */}
       <Services/>
       {/* services end */}

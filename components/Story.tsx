@@ -12,7 +12,7 @@ const Story: React.FC = () => {
           data-scroll=""
           data-scroll-offset={40}
         >
-         I am a Computer Engineer specializing in React and Next.js development, with a future aim to enhance my professional development and build a successful career as a developer.
+         I am a Software Developer with a Bachelor's in Computer Engineering. I build responsive, scalable web applications with React.js, Next.js and TypeScript, including core banking, ERP, POS and hotel management systems. I focus on clean code, smooth API integration and interfaces that are easy to use.
         </blockquote>
         {/* quote end */}
       </div>

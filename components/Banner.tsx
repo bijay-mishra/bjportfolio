@@ -69,18 +69,19 @@ const Image: React.FC<ImageProps> = ({ banner_image }) => {
             <div className="col-lg-4" />
             <div className="col-lg-8">
               <div className="trm-banner-text">
-                <div className="trm-label trm-mb-20">Hi my new friend!</div>
-                <h1 className="trm-mb-30 ">
-                "Crafting Web 
+                <div className="trm-label trm-mb-20">Hi, I'm Bijay Mishra</div>
+                <h1 className="trm-mb-30">
+                  Software
                   <br />
-                  Magic!"
+                  Developer
                 </h1>
                 <a
-                  data-fancybox=""
-                  href="https://www.youtube.com/watch?v=bRrIhgn52m0&list=PLLBWNs6n7YMUihYEVNEUGB29t3Rfq6bTa&index=3"
+                  href="#projects"
+                  data-scroll-to="#projects"
+                  data-scroll-offset={-130}
                   className="trm-btn trm-btn-border"
                 >
-                  Video Resume <i className="fas fa-play" />
+                  View my projects <i className="fas fa-arrow-down" />
                 </a>
               </div>
               <a

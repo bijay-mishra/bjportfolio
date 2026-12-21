@@ -8,7 +8,7 @@ const TrueManModeCss: React.FC = () => {
     <head>
       <link
         rel="stylesheet"
-        href={`css/style-${mode ? "dark" : "light"}.css`}
+        href={`/css/style-${mode ? "dark" : "light"}.css`}
       />
     </head>
   );

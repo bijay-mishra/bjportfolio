@@ -423,3 +423,92 @@ img.mfp-img {
   width: 100% !important;
   height: 100% !important;
 } */
+
+/* Services: icon above each title */
+.service-icon {
+  display: block;
+  margin-bottom: 20px;
+  font-size: 36px;
+  color: #afb42b;
+}
+
+/* Testimonials: initials shown in place of a photo */
+.testimonial-initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background-color: #afb42b;
+  color: #00283a;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* Portfolio project cards */
+.project-col {
+  display: flex;
+}
+.project-card {
+  width: 100%;
+}
+.project-card .trm-cover-frame.project-cover img {
+  object-position: left top;
+}
+.project-card .project-cover-mobile {
+  background: linear-gradient(135deg, #00283a, #0a5a7d);
+}
+.project-card .trm-cover-frame.project-cover-mobile img {
+  object-fit: contain;
+  object-position: center;
+  padding: 16px 0;
+}
+.project-card .project-cover-icon {
+  background: linear-gradient(135deg, #00283a, #0a5a7d);
+}
+.project-card .project-cover-icon i {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 56px;
+  color: #c0ca33;
+}
+
+/* Resume cards */
+.resume-card {
+  width: 100%;
+}
+.resume-link {
+  display: inline-block;
+  margin-top: 20px;
+}
+
+/* Blog articles */
+.blog-article {
+  margin-bottom: 40px;
+}
+.blog-article p,
+.blog-article ul {
+  margin-bottom: 20px;
+}
+.blog-article h5 {
+  margin: 30px 0 15px;
+}
+.blog-article pre {
+  margin: 0 0 20px;
+  padding: 20px;
+  overflow-x: auto;
+  border-radius: 10px;
+  background-color: #00141f;
+  color: #e6edf0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Contact popup: grow with its content so messages are not cut off */
+#trm-order .trm-popup-content {
+  max-height: none;
+}

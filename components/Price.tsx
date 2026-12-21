@@ -4,7 +4,7 @@ const Price: React.FC = () => {
       <div className="col-lg-12">
         {/* title */}
         <h5 className="trm-mb-40 trm-title-with-divider">
-          Price plans <span data-number={8} />
+          Price plans <span data-number={4} />
         </h5>
       </div>
       <div className="col-lg-6">
@@ -21,16 +21,16 @@ const Price: React.FC = () => {
           {/* card header end */}
           {/* price */}
           <div className="trm-price-number">
-            <sup>$</sup>35<sup>h</sup>
+            <sup>$</sup>20<sup>/ hour</sup>
           </div>
           {/* price end */}
           <div className="trm-divider trm-mb-40 trm-mt-40" />
           {/* price list */}
           <ul className="trm-price-list">
-            <li className="trm-label">Quick tasks or bug fixes.</li>
-            <li className="trm-label">Small feature development.</li>
-            <li className="trm-label trm-label-light">Code review and optimization.</li>
-            <li className="trm-label trm-label-light">Flexible and scalable support.</li>
+            <li className="trm-label">Bug fixes and quick tasks</li>
+            <li className="trm-label">New features and pages</li>
+            <li className="trm-label">Code review and optimization</li>
+            <li className="trm-label">Pay only for the hours used</li>
           </ul>
           {/* price list end */}
           <a data-fancybox="" href="#trm-order" className="trm-btn">
@@ -48,21 +48,21 @@ const Price: React.FC = () => {
         >
           {/* card header */}
           <div className="trm-price-header">
-            <h6>Full Time</h6>
+            <h6>Website Project</h6>
           </div>
           {/* card header end */}
           {/* price */}
           <div className="trm-price-number">
-            <sup>$</sup>3999<sup>h</sup>
+            <sup>from $</sup>650<sup>/ project</sup>
           </div>
           {/* price end */}
           <div className="trm-divider trm-mb-40 trm-mt-40" />
           {/* price list */}
           <ul className="trm-price-list">
-            <li className="trm-label">Full project development.</li>
-            <li className="trm-label">Ongoing maintenance.</li>
-            <li className="trm-label">Continuous updates.</li>
-            <li className="trm-label">Seamless collaboration.</li>
+            <li className="trm-label">Responsive business website</li>
+            <li className="trm-label">React.js or Next.js build</li>
+            <li className="trm-label">Contact form and basic SEO</li>
+            <li className="trm-label">Fixed price agreed upfront</li>
           </ul>
           {/* price list end */}
           <a data-fancybox="" href="#trm-order" className="trm-btn">

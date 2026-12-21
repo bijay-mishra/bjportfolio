@@ -1,32 +1,38 @@
 import { Swiper, SwiperSlide } from "swiper/react";
 import { sliderProps } from "../utility/sliderProps";
 
+// Change to true to show the testimonials section again.
+export const SHOW_TESTIMONIALS: boolean = false;
+
 const testimonialsData = [
   {
-    name: "Binit Lamichhane",
-    title: "MERN Stack Developer",
+    name: "Er. Sushil Sapkota",
+    initials: "SS",
+    title: "Chief Executive Officer",
+    // Quoted from the employment letter.
     testimonial:
-      "Bijay Mishra is a talented React.js and Next.js developer with a knack for solving complex problems efficiently. His commitment to clean code and delivering quality work makes him a true asset to any team. It’s always a pleasure collaborating with him!",
-    imgSrc: "/img/testimonials/1.jpg",
+      "He has demonstrated strong technical skills, problem-solving abilities, teamwork, professionalism, and willingness to learn new technologies. … He has consistently demonstrated commitment to his responsibilities and a professional approach to his work.",
   },
-  
   {
-    name: "Nabin Bhusal",
-    title: "React Native Developer",
+    name: "Bhuvan Joshi",
+    initials: "BJ",
+    title: "Senior Software Engineer",
+    // Once Bhuvan agrees, replace the text below with this quote:
+    // "Bijay is a dependable developer who writes clean code and takes real ownership of the work. Strong in React.js and Next.js, quick to learn, and calm when solving difficult problems. I would gladly recommend Bijay to any team."
     testimonial:
-      "Bijay is a skilled React.js and Next.js developer who delivers user-friendly, efficient solutions. His attention to detail and problem-solving abilities make him an invaluable team player!",
-    imgSrc: "/img/testimonials/2.jpg",
+      "Bhuvan is a professional reference for my work in React.js and Next.js development, and can speak about my skills, teamwork and approach to projects.",
   },
-  
 ];
 
 const Testimonials: React.FC = () => {
+  if (!SHOW_TESTIMONIALS) return null;
+
   return (
     <div className="row">
       <div className="col-lg-12">
         {/* title */}
         <h5 className="trm-mb-40 trm-title-with-divider">
-          Testimonials <span data-number={9} />
+          Testimonials <span data-number={5} />
         </h5>
 
       
@@ -46,7 +52,9 @@ const Testimonials: React.FC = () => {
                 data-swiper-parallax-duration={800}
               >
                 <div className="trm-testimonial-author">
-                  <img src={testimonial.imgSrc} alt="Client" />
+                  <div className="testimonial-initials" aria-hidden="true">
+                    {testimonial.initials}
+                  </div>
                   <h6 className="trm-mb-15">{testimonial.name}</h6>
                   <div className="trm-text-sm trm-accent-color">
                     <i>{testimonial.title}</i>
@@ -59,14 +67,16 @@ const Testimonials: React.FC = () => {
             </SwiperSlide>
           ))}
 
-          <div className="trm-slider-navigation">
-            <div className="trm-testimonials-slider-prev trm-btn trm-btn-circle">
-              <i className="fas fa-arrow-left" />
+          {testimonialsData.length > 1 && (
+            <div className="trm-slider-navigation">
+              <div className="trm-testimonials-slider-prev trm-btn trm-btn-circle">
+                <i className="fas fa-arrow-left" />
+              </div>
+              <div className="trm-testimonials-slider-next trm-btn trm-btn-circle">
+                <i className="fas fa-arrow-right" />
+              </div>
             </div>
-            <div className="trm-testimonials-slider-next trm-btn trm-btn-circle">
-              <i className="fas fa-arrow-right" />
-            </div>
-          </div>
+          )}
         </Swiper>
         {/* testimonials slider end */}
       </div>

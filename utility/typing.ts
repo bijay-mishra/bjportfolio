@@ -2,10 +2,10 @@ export const typing = () => {
   const text = document.querySelector(".trm-typed-text") as HTMLElement;
 
   const words: string[] = [
-    "React developer",
-    "App Developer",
-    "Nextjs Developer",
-    "Dot net Developer",
+    "a Software Developer",
+    "a Frontend Developer",
+    "a React.js Developer",
+    "a Next.js Developer",
   ];
 
   setTyper(text, words);

@@ -13,7 +13,7 @@ const Footer: React.FC = () => {
       <div className="trm-label">
         Developed by:{" "}
         <a
-          href="#"
+          href="https://www.linkedin.com/in/bijay-mishra-574863288/"
           target="_blank"
           rel="noopener noreferrer"
         >

@@ -1,122 +1,138 @@
 "use client";
 
-import React, { FC, useContext, useEffect } from "react";
+import { FC, useContext, useEffect } from "react";
 import { context } from "../../context/context";
 import TrueManLayout from "../../layout/TrueManLayout";
-import Seo from "components/Seo";
+
+interface Entry {
+  title: string;
+  place: string;
+  period: string;
+  description: string;
+  certificate?: string;
+}
+
+const experience: Entry[] = [
+  {
+    title: "Software Developer",
+    place: "Kathmandu, Nepal",
+    period: "Apr 2025 - Present",
+    description:
+      "Develop and maintain scalable web applications with React.js, Next.js and TypeScript. Work on core banking, ERP, POS and hotel management systems, focusing on frontend development, API integration and user experience.",
+  },
+  {
+    title: "Frontend Developer",
+    place: "Lalitpur, Nepal",
+    period: "Sep 2024 - Mar 2025",
+    description:
+      "Developed responsive web applications with React.js and Next.js. Built UI components and application features for client projects and enterprise applications, including Finmax SalesApp Web.",
+  },
+];
 
 const skills = [
+  { title: "Frontend", items: ["React.js", "Next.js", "TypeScript", "JavaScript (ES6/7)"] },
+  { title: "Styling and state", items: ["HTML5", "CSS3", "Bootstrap", "Redux"] },
+  { title: "Tools and teamwork", items: ["Git", "GitHub", "GitLab", "Team collaboration"] },
+];
+
+const education: Entry[] = [
+  {
+    title: "Bachelor of Computer Engineering",
+    place: "Universal Engineering and Science College, Lalitpur",
+    period: "Sep 2019 - Aug 2024",
+    description:
+      "Bachelor's degree in computer engineering, the base for my work as a software developer.",
+  },
+  {
+    title: "Higher Secondary (+2)",
+    place: "Takshashila Academy Secondary School, Kathmandu",
+    period: "Jul 2016 - Aug 2018",
+    description: "Completed under the National Examination Board.",
+  },
+  {
+    title: "School Leaving Certificate",
+    place: "Shree Thalchour Secondary School, Bajhang",
+    period: "May 2004 - Apr 2015",
+    description: "Completed secondary school with the School Leaving Certificate (SLC).",
+  },
+  {
+    title: "Full Stack using MERN",
+    place: "Dursikshya Educational Network, Kathmandu",
+    period: "Certificate, July 2023",
+    description:
+      "90-hour training in MongoDB, Express.js, React.js and Node.js, completed with the grade Excellent.",
+    certificate: "/files/diploma.jpg",
+  },
+];
+
+const languages = [
   { title: "Nepali", level: "Native", progress: 100 },
-  { title: "English", level: "90%", progress: 90 },
-  { title: "Hindi", level: "80%", progress: 80 },
-  { title: "Other", level: "60%", progress: 60 },
-  { title: "Html", level: "100%", progress: 100 },
-  { title: "CSS", level: "100%", progress: 100 },
-  { title: "SCSS", level: "90%", progress: 80 },
-  { title: "jQuery", level: "90%", progress: 90 },
-  { title: "Vue js", level: "85%", progress: 90 },
-  { title: "Js", level: "80%", progress: 80 },
+  { title: "English", level: "Full professional", progress: 90 },
+  { title: "Hindi", level: "Professional working", progress: 70 },
 ];
 
-const knowledge = [
-  ["React.js", "Next.js", "HTML5","Git"],
-  ["GitHub","CSS3", "Javascript", "Bootstrap"],
-  ["Typescript", "Redux", "Material-UI","Netlify"],
-  
-];
+const EntryCard: FC<{ entry: Entry }> = ({ entry }) => (
+  <div className="col-lg-6 project-col">
+    <div
+      className="trm-service-icon-box resume-card trm-scroll-animation trm-active-el"
+      data-scroll
+      data-scroll-offset={40}
+    >
+      <h6 className="trm-mb-15">{entry.title}</h6>
+      <p className="trm-mb-15">{entry.place}</p>
+      <div className="trm-text-sm trm-accent-color trm-mb-15">
+        <i>{entry.period}</i>
+      </div>
+      <div>{entry.description}</div>
+      {entry.certificate && (
+        <a
+          data-fancybox
+          href={entry.certificate}
+          className="trm-label trm-label-color resume-link"
+        >
+          View certificate <i className="fas fa-arrow-right" />
+        </a>
+      )}
+    </div>
+  </div>
+);
 
-const employmentHistory = [
-  {
-    position: "Thalchour Secondary School",
-    address: "Bajhang, Nepal",
-    duration: "2005 - 2015",
-    description:
-      "Completed my high school education and successfully achieved my SLC (School Leaving Certificate). This phase laid the foundation for my academic and professional growth.",
-    // diploma: "files/diploma.jpg",
-  },
-  {
-    position: "Takshashila Academy",
-    address: "Kathmandu, Nepal",
-    duration: "2016 - 2018",
-    description:
-      "Completed my +2 education in Science, focusing on preparing me for a career in technology and engineering.",
-    // diploma: "files/diploma.jpg",
-  },
-  {
-    position: "Universal Engineering & Science College",
-    address: "Lalitpur,Nepal",
-    duration: "2019 - 2024",
-    description:
-      "Pursuing a Bachelor's degree in Computer Engineering, specializing in software development, algorithms, and system design. Gained hands-on experience with modern technologies and completed several academic projects.",
-  },
-  {
-    position: "Web Developer at Graycode Technology",
-    address: "Pulchowk, Lalitpur",
-    duration: "Jan 2024 - Present",
-    description:
-      "Currently working as a Frontend Developer specializing in React.js, Next.js, JavaScript, and TypeScript. Contributing to building robust, scalable, and user-friendly web applications while collaborating with cross-functional teams.",
-  },
-  {
-    position: "Trainings and Certifications",
-    address: "Dursikshya Educational Network",
-    duration: "Full Stack Web Development",
-     description:
-      "Jamal, Kathmandu",
-     diploma: "files/diploma.jpg",
-  },
-];
+const Heading: FC<{ title: string; number: number }> = ({ title, number }) => (
+  <div className="col-lg-12">
+    <h5 className="trm-mb-40 trm-title-with-divider">
+      {title} <span data-number={number} />
+    </h5>
+  </div>
+);
 
 const Index: FC = () => {
   const { banner_image_function, page_info_function } = useContext(context);
 
   useEffect(() => {
     banner_image_function("/img/banner2.jpg");
-    page_info_function("My Skills<br>and History", "resume", "resume");
+    page_info_function("Experience<br>and skills", "resume", "resume");
   }, []);
 
   return (
     <TrueManLayout>
-       {/* <Seo
-        title="Bijaya Mishra - Home"
-        description="Welcome to Bijaya Mishra's portfolio. Discover my skills, projects, and experience in web development."
-        url="https://bijayamishra.com.np"
-      /> */}
-      {/* Skills */}
+      {/* Work experience. No heading: the first cards overlap the banner */}
       <div className="row">
-        {skills.map((skill, index) => (
-          <div key={index} className="col-lg-6">
-            <div
-              className="trm-skill-card trm-scroll-animation trm-active-el"
-              data-scroll
-              data-scroll-offset={40}
-            >
-              <div className="trm-skill-header">
-                <h6 className="trm-mb-15">{skill.title}</h6>
-                <span className="trm-label trm-label-light">{skill.level}</span>
-              </div>
-              <div className="trm-progressbar-frame">
-                <div className={`trm-progressbar p${skill.progress}`} />
-              </div>
-            </div>
-          </div>
+        {experience.map((entry) => (
+          <EntryCard entry={entry} key={entry.title} />
         ))}
       </div>
 
-      {/* Knowledge */}
       <div className="row">
-        <div className="col-lg-12">
-          <h5 className="trm-mb-40 trm-title-with-divider">
-            Knowledge <span data-number={2} />
-          </h5>
-        </div>
+        <Heading title="Skills" number={1} />
         <div className="col-lg-12">
           <div className="trm-card">
             <div className="row">
-              {knowledge.map((category, index) => (
-                <div key={index} className="col-lg-4">
-                  <ul className="trm-list">
-                    {category.map((item, idx) => (
-                      <li key={idx}>{item}</li>
+              {skills.map((group) => (
+                <div key={group.title} className="col-lg-4">
+                  <h6 className="trm-mb-20">{group.title}</h6>
+                  <ul className="trm-list trm-mb-20">
+                    {group.items.map((item) => (
+                      <li key={item}>{item}</li>
                     ))}
                   </ul>
                 </div>
@@ -126,42 +142,26 @@ const Index: FC = () => {
         </div>
       </div>
 
-      {/* Employment History */}
       <div className="row">
-        <div className="col-lg-12">
-          <h5 className="trm-mb-40 trm-title-with-divider">
-            Employment History <span data-number={3} />
-          </h5>
-        </div>
-        {employmentHistory.map((job, index) => (
-          <div key={index} className="col-lg-6">
+        <Heading title="Education and training" number={2} />
+        {education.map((entry) => (
+          <EntryCard entry={entry} key={entry.title} />
+        ))}
+      </div>
+
+      <div className="row">
+        <Heading title="Languages" number={3} />
+        {languages.map((language) => (
+          <div key={language.title} className="col-lg-4">
             <div
-              className="trm-timeline-item trm-scroll-animation trm-active-el"
+              className="trm-skill-card trm-scroll-animation trm-active-el"
               data-scroll
               data-scroll-offset={40}
             >
-              <div className="trm-timeline-mark-light" />
-              <div className="trm-timeline-mark" />
-              <div className="trm-a trm-timeline-content">
-                <div className="trm-card-header">
-                  <div className="trm-left-side">
-                    <h6 className="trm-mb-15">{job.position}</h6>
-                    <p className="trm-mb-15">{job.address}</p>
-                    <div className="trm-text-sm trm-accent-color trm-mb-15">
-                      <i>{job.duration}</i>
-                    </div>
-                  </div>
-                </div>
-                <div className="trm-mb-20">{job.description}</div>
-                {job.diploma && (
-                  <a
-                    data-fancybox
-                    href={job.diploma}
-                    className="trm-label trm-label-color"
-                  >
-                   View Certificate <i className="fas fa-arrow-right" />
-                  </a>
-                )}
+              <h6 className="trm-mb-15">{language.title}</h6>
+              <div className="trm-label trm-label-light trm-mb-15">{language.level}</div>
+              <div className="trm-progressbar-frame">
+                <div className={`trm-progressbar p${language.progress}`} />
               </div>
             </div>
           </div>

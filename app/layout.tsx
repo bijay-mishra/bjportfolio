@@ -13,8 +13,9 @@ import StateProvider from "../context/context";
 // import seoConfig from "@lib/seo.config";
 
 export const metadata = {
-  title: "Bijay-Mishra",
-  description: "Computer Engineer",
+  title: "Bijay Mishra | Software Developer",
+  description:
+    "Software Developer in Kathmandu, Nepal, building web applications with React.js, Next.js and TypeScript.",
   image: "/img/avatar.jpg",
 };
 

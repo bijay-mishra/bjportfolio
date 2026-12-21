@@ -31,7 +31,7 @@ const TopBar: React.FC<TopBarProps> = ({ onePage }) => {
           <Link legacyBehavior href="/">
             <a className="trm-logo-frame trm-anima-link">
               <div className="trm-logo-text">
-                Cod<span>er.</span>
+                Bij<span>ay.</span>
               </div>
             </a>
           </Link>

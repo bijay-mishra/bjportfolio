@@ -43,7 +43,7 @@ const dob = "2000-05-06";
             </div>
             <h5 className="trm-name trm-mb-15">Bijay Mishra</h5>
             <div className="trm-label">
-              I`m{" "}
+              I'm{" "}
               <span className="trm-typed-text">
               </span>
             </div>
@@ -59,9 +59,6 @@ const dob = "2000-05-06";
             <a href="https://github.com/bijay-mishra" target="_blank">
               <i className="fab fa-github" />
             </a>
-            <a href="https://x.com/?lang=en" target="_blank">
-              <i className="fab fa-twitter" />
-            </a>
           </div>
           <div className="trm-divider trm-mb-40 trm-mt-40" />
           <ul className="trm-table trm-mb-20">
@@ -69,18 +66,10 @@ const dob = "2000-05-06";
               <div className="trm-label">Residence:</div>
               <div className="trm-label trm-label-light">Kathmandu, Nepal</div>
             </li>
-            {/* <li>
-              <div className="trm-label">Work:</div>
-              <div className="trm-label trm-label-light">Riddhasoft Pvt. Ltd.</div>
-            </li> */}
              <li>
               <div className="trm-label">Position:</div>
               <div className="trm-label trm-label-light">Software Developer</div>
             </li>
-            {/* <li>
-              <div className="trm-label">Duration:</div>
-              <div className="trm-label trm-label-light">Feb 2024-Present</div>
-            </li> */}
            <li>
   <div className="trm-label">Age:</div>
   <div className="trm-label trm-label-light">

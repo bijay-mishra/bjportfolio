@@ -11,11 +11,11 @@ const Counter: React.FC = () => {
           data-scroll-offset={40}
         >
           <div className="trm-counter-number">
-            <span className="trm-counter">25</span>
+            <span className="trm-counter">2</span>
             <span className="trm-counter-symbol">+</span>
           </div>
           <div className="trm-divider trm-mb-20 trm-mt-20" />
-          <div className="trm-label">Completed projects</div>
+          <div className="trm-label">Years of experience</div>
         </div>
         {/* counter end */}
       </div>
@@ -27,11 +27,11 @@ const Counter: React.FC = () => {
           data-scroll-offset={40}
         >
           <div className="trm-counter-number">
-            <span className="trm-counter">20</span>
+            <span className="trm-counter">9</span>
             <span className="trm-counter-symbol">+</span>
           </div>
           <div className="trm-divider trm-mb-20 trm-mt-20" />
-          <div className="trm-label">Happy customers</div>
+          <div className="trm-label">Projects worked on</div>
         </div>
         {/* counter end */}
       </div>
@@ -43,11 +43,10 @@ const Counter: React.FC = () => {
           data-scroll-offset={40}
         >
           <div className="trm-counter-number">
-            <span className="trm-counter">8</span>
-            <span className="trm-counter-symbol">+</span>
+            <span className="trm-counter">3</span>
           </div>
           <div className="trm-divider trm-mb-20 trm-mt-20" />
-          <div className="trm-label">Honors and Awards</div>
+          <div className="trm-label">Languages spoken</div>
         </div>
         {/* counter end */}
       </div>
